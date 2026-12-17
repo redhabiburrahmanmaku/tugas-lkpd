@@ -1,10 +1,4 @@
 <?php
     $koneksi = mysqli_connect("localhost", "root", "root", "db_smkmuh3_rpl");
 
-    // Hanya untuk testing: Hapus baris echo ini jika koneksi sudah berhasil!
-    if ($koneksi) {
-        echo "Hore! Jembatan PHP ke MySQL Berhasil Tersambung!";
-    } else {
-        echo "Waduh, Koneksi Gagal!";
-    }
 ?>
